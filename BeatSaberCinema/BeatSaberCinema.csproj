@@ -60,8 +60,8 @@
 		<Reference Include="BetterSongList">
 			<HintPath>$(BeatSaberDir)\Plugins\BetterSongList.dll</HintPath>
 		</Reference>
-		<Reference Include="BGLib.Appflow, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Publicize="true">
-			<HintPath>$(BeatSaberDir)\Beat Saber_Data\Managed\BGLib.Appflow.dll</HintPath>
+		<Reference Include="BGLib.AppFlow, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Publicize="true">
+			<HintPath>$(BeatSaberDir)\Beat Saber_Data\Managed\BGLib.AppFlow.dll</HintPath>
 		</Reference>
 		<Reference Include="BGLib.DotnetExtension">
 			<HintPath>$(BeatSaberDir)\Beat Saber_Data\Managed\BGLib.DotnetExtension.dll</HintPath>
